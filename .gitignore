@@ -1,0 +1,13 @@
+# Windows metadata
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary and generated files
+*.tmp
+*.bak
